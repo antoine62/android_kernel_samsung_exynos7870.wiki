@@ -33,7 +33,7 @@ Or, open the twrp terminal, and run
 
     mkdir /a
     mount /data/rootfs.img /a
-    cp /path/to/ubports.rules /a/etc    /udev/rules.d/
+    cp /path/to/ubports.rules /a/etc/udev/rules.d/
 
 Or:
 Wait for the zip that will do this for you.
