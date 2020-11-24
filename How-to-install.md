@@ -12,7 +12,9 @@ Then, do this (taken from the ubports gsi port guide)
     Flash GSI zip
 
 
-If you only do this, it wont boot,
+If you only do this, it wont boot:
+
+
     Flash halium ramdisk zip
     Flash apparmor enabler (optional but recommended)
 
@@ -21,17 +23,17 @@ If you only do this, it wont boot,
 
 Copy the udev rules to /etc/udev/rules.d/ :
 
-Boot in twrp
-On your computer, do this:
-adb shell mkdir /a
-adb shell mount /data/rootfs.img /a
-adb push /path/to/ubports.rules /a/etc/udev/rules.d/
+    Boot in twrp
+    On your computer, do this:
+    adb shell mkdir /a
+    adb shell mount /data/rootfs.img /a
+    adb push /path/to/ubports.rules /a/etc/udev/rules.d/
 
 Or, open the twrp terminal, and run
 
-mkdir /a
-mount /data/rootfs.img /a
-cp /path/to/ubports.rules /a/etc/udev/rules.d/
+    mkdir /a
+    mount /data/rootfs.img /a
+    cp /path/to/ubports.rules /a/etc    /udev/rules.d/
 
 Or:
 Wait for the zip that will do this for you.
