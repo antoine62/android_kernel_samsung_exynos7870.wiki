@@ -13,8 +13,8 @@ Then, do this (taken from the ubports gsi port guide)
 
 
 If you only do this, it wont boot,
- Flash halium ramdisk zip
- Flash apparmor enabler (optional but recommended)
+Flash halium ramdisk zip
+Flash apparmor enabler (optional but recommended)
 
 
 
